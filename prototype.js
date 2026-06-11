@@ -8,9 +8,9 @@ function Studden(Fullname, ID, Age, Hometown) {
         return `${this.Fullname} ${this.ID} ${this.Hometown}`;
     };
 };
-const Sinhvien1 = new Studden('Nguyen Viet Bach', '25001234', 2007, 'Hanoi');
-const Sinhvien2 = new Studden('Pham Quang Minh', '25003456', 2007, 'Yenbai');
-const Sinhvien3 = new Studden('Nguyen Hai Anh', '25001346', 2006, 'Nghe An');
+const Sinhvien1 = new Studden('Nguyen Viet Bach', '123456', 2007, 'Hanoi');
+const Sinhvien2 = new Studden('Pham Quang Minh', '123456', 2007, 'Yenbai');
+const Sinhvien3 = new Studden('Nguyen Hai Anh', '123456', 2006, 'Nghe An');
 // ham kiem tra cha me cua ham khai bao
 console.log(Object.getPrototypeOf(Sinhvien1));
 // kiem tra kieu cha me cua ham khai bao
