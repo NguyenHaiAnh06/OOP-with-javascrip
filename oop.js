@@ -32,5 +32,5 @@ if (studen[inputkey]) {
 }
 studen.getAge2();
 console.log(studen.age);
-studen.gmail = '25001346@gmail.com';
+studen.gmail = '2502xxxx@gmail.com';
 console.log(studen.gmail);
